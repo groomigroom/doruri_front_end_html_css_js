@@ -233,18 +233,11 @@
 
             try {
                 // 1. CSRF 토큰 발급
-                const csrfResponse = await fetch("/event-boolean/csrf-token", {
-                    method: "GET",
-                    credentials: "same-origin"
-                });
+                const csrfToken =
+                    document.querySelector('meta[name="_csrf"]').content;
 
-                if (!csrfResponse.ok) {
-                    throw new Error("CSRF 토큰 발급 실패");
-                }
-
-                const csrfData = await csrfResponse.json();
-
-                console.log("CSRF 토큰 발급 완료");
+                const csrfHeader =
+                    document.querySelector('meta[name="_csrf_header"]').content;
 
                 // 2. 로그인 사용자 확인 및 POST 요청
                 const response = await fetch("/event-boolean/registration", {
@@ -252,7 +245,7 @@
                     credentials: "same-origin",
                     headers: {
                         "Content-Type": "application/json",
-                        [csrfData.headerName]: csrfData.token
+                        [csrfHeader]: csrfToken
                     },
                     body: JSON.stringify({
                         originalLink: "txt-7th-year"
