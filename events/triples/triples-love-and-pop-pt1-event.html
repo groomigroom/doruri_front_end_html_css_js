@@ -233,8 +233,6 @@
 
         let triples_e_result = [];
 
-        let triples_e_result_count = 0;
-
         const triples_e_result_count_check = () => {
             let triples_e_result_count = 0;
 
@@ -244,6 +242,7 @@
                 }
             }
             console.log(triples_e_result_count);
+            triples_e_last_result_span.textContent = `정답 : ${triples_e_result_count} 개`;
         };
 
         const triples_e_last_result_span = document.querySelector(".triples_e_last_result_span");
@@ -258,7 +257,7 @@
                     console.log(triples_e_result);
                 }
                 triples_e_result_count_check();
-                triples_e_last_result_span.textContent = `정답 : ${triples_e_result_count} 개`;
+                // triples_e_last_result_span.textContent = `정답 : ${triples_e_result_count} 개`;
             });
         });
 
