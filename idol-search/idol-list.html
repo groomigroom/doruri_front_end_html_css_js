@@ -21,34 +21,38 @@
         }
 
         .idolList_trainf {
-            width: 720px;
-            height: 570px;
+            width: 920px;
+            height: 680px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
         }
 
         .idolList_train {
-            width: 720px;
-            height: 190px;
+            width: 920px;
+            height: 200px;
             display: flex;
             justify-content: space-between;
         }
 
         .idolList_link {
             display: block;
-            width: 150px;
-            height: 150px;
+            width: 200px;
+            height: 200px;
             position: relative;
         }
 
         .idolList_link_a {
-            width: 150px;
-            height: 150px;
+            width: 160px;
+            height: 160px;
             position: absolute;
-            top: 0px;
-            left: 0px;
+            top: 20px;
+            left: 20px;
         }
 
         .idolList_link_a>img {
-            width: 150px;
+            width: 160px;
             border-radius: 25px;
             position: absolute;
             top: 0px;
@@ -59,8 +63,8 @@
         }
 
         .idolList_link_a>div {
-            width: 150px;
-            height: 150px;
+            width: 160px;
+            height: 160px;
             border-radius: 25px;
             position: absolute;
             top: 0px;
@@ -157,21 +161,31 @@
         </section>
         <div class="header_back_ghost"></div>
         <section class="idolList_array_btns">
-            <section>
-                <button onclick="idollistAIdsNormal()" id="idollistAIdsNormal_btn">등록 순 정렬</button>
-                <button onclick="idollistAIdsKoreanSortToArray()" id="idollistAIdsKoreanSortToArray_btn">한국어 순정렬</button>
-                <button onclick="idollistAIdsKoreanReverseSortToArray()" id="idollistAIdsKoreanReverseSortToArray_btn">한국어 역정렬</button>
-                <button onclick="idollistAIdsEnglishSortToArray()" id="idollistAIdsEnglishSortToArray_btn">영어 순정렬</button>
-                <button onclick="idollistAIdsEnglishReverseSortToArray()" id="idollistAIdsEnglishReverseSortToArray_btn">영어 역정렬</button>
+            <section style="width: 720px; height: 40px; display: flex; justify-content: space-between;">
+                <button onclick="idollistAIdsNormal()" id="idollistAIdsNormal_btn" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                        onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">등록 순 정렬</button>
+                <button onclick="idollistAIdsKoreanSortToArray()" id="idollistAIdsKoreanSortToArray_btn" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                        onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">한국어 순정렬</button>
+                <button onclick="idollistAIdsKoreanReverseSortToArray()" id="idollistAIdsKoreanReverseSortToArray_btn" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                        onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">한국어 역정렬</button>
+                <button onclick="idollistAIdsEnglishSortToArray()" id="idollistAIdsEnglishSortToArray_btn" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                        onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">영어 순정렬</button>
+                <button onclick="idollistAIdsEnglishReverseSortToArray()" id="idollistAIdsEnglishReverseSortToArray_btn" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                        onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">영어 역정렬</button>
             </section>
         </section>
         <button onclick="idolListPartToLeft()" style="display: none;" id="to_left">왼쪽</button>
         <button onclick="idolListPartToRight()" id="to_right">오른쪽</button>
         <section
-            style="width: 720px; height: 570px; position: relative; margin: 0 auto; overflow: hidden;">
+            style="width: 920px; height: 680px; position: relative; margin: 0 auto; overflow: hidden;">
             <!-- overflow: hidden; -->
             <section class="idolList_part"
-                style="width: 1440px; height: 570px; display: flex; position: absolute; top: 0px; left: 0px; transition: all 0.6s ease 0s;">
+                style="width: 1840px; height: 680px; display: flex; position: absolute; top: 0px; left: 0px; transition: all 0.6s ease 0s;">
                 <section class="idolList_trainf">
                     <section class="idolList_train">
                         <div class="idolList_link">
@@ -462,6 +476,8 @@
     </div>
     <script src="../index.js"></script>
     <script>
+        document.querySelector("#idollistAIdsNormal_btn").style.display = "none"
+
         const idollistAll = [
             { groupNameKor: "트리플에스", groupNameEng: "tripleS", groupNameNormal: "tripleS", arrayNum: 1, href: "/group-main/24members/triples", borderColorHex: "#191919", imgSrc: "../group-main/triples/imgs/tri_m_img.jpg" },
             { groupNameKor: "투모로우바이투게더", groupNameEng: "TXT", groupNameNormal: "투모로우<br>바이<br>투게더", arrayNum: 2, href: "/group-main/5members/txt", borderColorHex: "#FF1E91", imgSrc: "../group-main/txt/img/txt_m_txtimg.jpg" },
@@ -1486,7 +1502,7 @@
         function idolListPartToRight() {
             document.querySelector("#to_right").style.display = "none"
             document.querySelector("#to_left").style.display = "block"
-            document.querySelector(".idolList_part").style.left = "-720px"
+            document.querySelector(".idolList_part").style.left = "-920px"
         }
     </script>
 </body>
