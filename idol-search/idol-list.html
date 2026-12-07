@@ -179,9 +179,15 @@
                         onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">영어 역정렬</button>
             </section>
         </section>
-        <section>
-            <button onclick="idolListPartToLeft()" style="display: none;" id="to_left">왼쪽</button>
-            <button onclick="idolListPartToRight()" id="to_right">오른쪽</button>
+        <section style="width: 100%; height: 680px; position: relative;">
+            <button onclick="idolListPartToLeft()" style="display: none;" id="to_left" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                    onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                    onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">왼쪽</button>
+            <button onclick="idolListPartToRight()" id="to_right" style="width: 150px; height: 40px; border: 5px solid #333; background-color: #fcfcfc; border-radius: 10px; font-weight: 700;
+    font-size: 16px; cursor: pointer;" onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                    onmouseover="this.style.backgroundColor = '#333'; this.style.color = '#fcfcfc';"
+                    onmouseleave="this.style.backgroundColor = '#fcfcfc'; this.style.color= '#333';">오른쪽</button>
             <section
                 style="width: 920px; height: 680px; position: relative; margin: 0 auto; overflow: hidden;">
                 <section class="idolList_part"
@@ -1506,6 +1512,8 @@
             document.querySelector("#to_left").style.display = "block"
             document.querySelector(".idolList_part").style.left = "-920px"
         }
+
+        idolListPartToLeft()
     </script>
 </body>
 
