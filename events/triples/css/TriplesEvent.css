@@ -1,5 +1,5 @@
 .triplesevent_full {
-    width: 100vw;
+    width: 100%;
     background-color: #fcfcfc;
 }
 
@@ -315,15 +315,13 @@ nav > ul > li > ul > li:hover > a {
 .tri_e_last_win_part, .tri_e_last_lose_part {
     width: 100%;
     height: 700px;
-    position: absolute;
+    position: relative;
     z-index: 100;
-    top: 401px;
-    left: 0px;
     background-color: #fcfcfc;
 }
 
 .tri_e_p_win_intropp {
-    width: 100vw;
+    width: 100%;
     height: 145px;
 }
 
@@ -407,10 +405,8 @@ nav > ul > li > ul > li:hover > a {
     border: 5px solid #333;
     border-radius: 25px;
     overflow: hidden;
-    position: absolute;
-    top: 145px;
-    left: 50%;
-    transform: translateX(-50%);
+    position: relative;
+    margin: 0 auto;
 }
 
 .tri_e_p_members_img {
@@ -447,18 +443,14 @@ nav > ul > li > ul > li:hover > a {
 .tri_e_p_close {
     width: 150px;
     height: 40px;
+    display: block;
     border: 5px solid #191919;
     border-radius: 10px;
     background-color: #fcfcfc;
     font-weight: 700;
     font-size: 16px;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-.tri_e_p_close_win {
-    top: 335px;
+    margin: 0 auto;
+    cursor: pointer;
 }
 
 .tri_e_p_close:hover {
@@ -472,14 +464,7 @@ nav > ul > li > ul > li:hover > a {
 
 .tri_e_p_pp_lose {
     font-size: 14px;
-    text-align: right;
+    width: 100%;
+    text-align: center;
     line-height: 14px;
-    position: absolute;
-    top: 60px;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-.tri_e_p_close_lose {
-    top: 114px;
 }
